@@ -1,0 +1,95 @@
+import type { Action } from "./Commandpalette.tsx";
+
+export const editorActions: Action[] = [
+  {
+    id: "new-file",
+    name: "Create file",
+    description: "Start a new blank file in the current workspace",
+    category: "File",
+    shortcut: "Ctrl+N",
+    keywords: ["add", "document", "touch"],
+  },
+  {
+    id: "search-files",
+    name: "Search files",
+    description: "Find and jump to any file in the project",
+    category: "Navigation",
+    shortcut: "Ctrl+P",
+    keywords: ["open", "find", "quick open"],
+  },
+  {
+    id: "settings",
+    name: "Open settings",
+    description: "Change your editor preferences and keybindings",
+    category: "Preferences",
+    shortcut: "Ctrl+,",
+    keywords: ["config", "options", "theme"],
+  },
+  {
+    id: "preview",
+    name: "Toggle preview",
+    description: "Show or hide the live rendered preview pane",
+    category: "View",
+    shortcut: "Ctrl+Shift+V",
+    keywords: ["markdown", "live"],
+  },
+  {
+    id: "format-doc",
+    name: "Format document",
+    description: "Run Prettier and fix indentation across the active file",
+    category: "Editor",
+    shortcut: "Shift+Alt+F",
+    keywords: ["lint", "prettier", "clean"],
+  },
+  {
+    id: "toggle-terminal",
+    name: "Toggle terminal",
+    description: "Open or collapse the integrated command-line panel",
+    category: "View",
+    shortcut: "Ctrl+`",
+    keywords: ["shell", "console", "bash"],
+  },
+];
+
+export const browserActions: Action[] = [
+  {
+    id: "new-tab",
+    name: "New tab",
+    description: "Open a blank browser tab",
+    category: "Tabs",
+    shortcut: "Ctrl+T",
+    keywords: ["window", "page"],
+  },
+  {
+    id: "bookmarks",
+    name: "Search bookmarks",
+    description: "Find a saved page or reading list item",
+    category: "Library",
+    shortcut: "Ctrl+Shift+O",
+    keywords: ["favorites", "saved"],
+  },
+  {
+    id: "history",
+    name: "View history",
+    description: "Browse recently visited sites and closed tabs",
+    category: "Library",
+    shortcut: "Ctrl+H",
+    keywords: ["recent", "back"],
+  },
+  {
+    id: "devtools",
+    name: "Open developer tools",
+    description: "Inspect DOM elements, network requests, and console logs",
+    category: "Developer",
+    shortcut: "F12",
+    keywords: ["inspect", "debug"],
+  },
+  {
+    id: "hard-reload",
+    name: "Hard reload page",
+    description: "Bypass cache and fetch fresh assets from the server",
+    category: "Navigation",
+    shortcut: "Ctrl+Shift+R",
+    keywords: ["refresh", "cache"],
+  },
+];
